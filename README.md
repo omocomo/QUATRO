@@ -69,16 +69,6 @@ Main component:
 - `compute_policy_loss_quatro`
 - Implements sequence-level policy optimization using QUATRO advantages.
 
----
-
-To quickly locate all QUATRO-related code, search for:
-
-```python
-# QUATRO Modification
-```
-
-throughout the repository.
-
 ## Installation
 
 Follow the original verl installation instructions.
